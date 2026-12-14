@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "PodBrief Studio — Show Notes, Chapters & Multilingual Summary",
+  "version": "1.0.0",
+  "description": "Turn any podcast/video transcript into clean show notes, YouTube chapters, and English/German/Arabic summaries.",
+  "permissions": ["activeTab", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "PodBrief Studio"
+  }
+}

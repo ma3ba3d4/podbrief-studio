@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PodBrief Studio</title>
+  <style>
+    body { width: 380px; margin: 0; padding: 14px; font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; }
+    h1 { font-size: 16px; margin: 0 0 8px; color: #38bdf8; }
+    input, textarea { width: 100%; box-sizing: border-box; background: #1e293b; color: #f8fafc; border: 1px solid #334155; border-radius: 6px; padding: 8px; margin-bottom: 8px; font-size: 12px; }
+    textarea { height: 110px; font-family: monospace; }
+    button { width: 100%; background: #38bdf8; color: #082f49; border: none; border-radius: 6px; padding: 8px; font-weight: 700; cursor: pointer; }
+    pre { background: #020617; border: 1px solid #1e293b; border-radius: 6px; padding: 8px; font-size: 11px; white-space: pre-wrap; max-height: 180px; overflow-y: auto; }
+  </style>
+</head>
+<body>
+  <h1>PodBrief Studio</h1>
+  <input id="epTitle" type="text" value="Episode 1: Building AI Products" />
+  <textarea id="transcript" placeholder="Paste transcript with timestamps (e.g. 00:00 Intro...)"></textarea>
+  <button id="genBtn" type="button">Generate Show Notes &amp; Chapters</button>
+  <pre id="out">Paste a transcript and click Generate.</pre>
+  <script src="./podbrief.js"></script>
+  <script src="./popup.js"></script>
+</body>
+</html>
